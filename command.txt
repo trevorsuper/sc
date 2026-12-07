@@ -26,3 +26,7 @@ cwebp -q 90 img.jpg -o img.webp
 
 x64 microarchitecture
 /lib64/ld-linux-x86-64.so.2 --help | grep supported
+
+reduce pdf size
+gs -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/printer -sOutputFile=output.pdf input.pdf
+alternate settings options /screen /ebook /prepress /default
